@@ -1,13 +1,90 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>hocus-focus-docs</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hocus Focus | Legal Docs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Hocus Focus</h1>
+            <p class="subtitle">Legal & Compliance Documentation</p>
+        </header>
+
+        <section class="card" id="privacy-policy">
+            <div class="card-header">
+                <h2>Privacy Policy</h2>
+            </div>
+            <div class="content">
+                <p><strong>Effective Date: June 16, 2026</strong></p>
+                <p>
+                    At Hocus Focus, we take your privacy and physical device security mathematically seriously. Our application is designed to operate completely offline by default, and we strictly minimize the data we process when you utilize our cloud synchronization features.
+                </p>
+
+                <h3>1. Data We Collect</h3>
+                <ul>
+                    <li><strong>Anonymous Device Signatures:</strong> We collect hardware IDs if you choose to utilize Biometric (Face ID / Touch ID) fallback locks, completely confined to your local Secure Enclave.</li>
+                    <li><strong>Task Metadata:</strong> Task titles, estimated sprints, and completion timestamps are encrypted and synced to Supabase if you create an active cloud account.</li>
+                    <li><strong>Profile Information:</strong> Optional display names and generated avatars.</li>
+                </ul>
+
+                <h3>2. How We Use Your Data</h3>
+                <p>
+                    Your task matrix is strictly utilized to provide cross-device synchronization and streak calculations. We fundamentally do not sell, rent, or algorithmically share your focus metrics with any third-party advertising networks.
+                </p>
+
+                <h3>3. Device Security (Local-First)</h3>
+                <p>
+                    Your PIN code and Biometric hashes are strictly sandboxed by iOS and Android operating systems. Our cloud architecture has absolutely zero access to your physical unlock parameters.
+                </p>
+            </div>
+        </section>
+
+        <section class="card" id="deletion-policy">
+            <div class="card-header">
+                <h2>Data Deletion Policy</h2>
+            </div>
+            <div class="content">
+                <p>
+                    In strict compliance with App Store guidelines, you have the absolute right to permanently purge your account and all associated data from our cloud infrastructure.
+                </p>
+                
+                <h3>Self-Service Account Destruction</h3>
+                <p>
+                    You can initiate a complete, irreversible data wipe directly from within the Hocus Focus mobile application. This executes a highly privileged database transaction that cascades through your task history, profile data, and authentication matrix.
+                </p>
+
+                <div class="step-box">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <p>Open the <strong>Hocus Focus</strong> app on your device.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <p>Tap the menu icon to open the <strong>Settings Sidebar</strong>.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <p>Under Account Security, tap <strong>Delete Account</strong>.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <p>Type <strong>DELETE</strong> into the red confirmation modal to permanently execute the purge.</p>
+                    </div>
+                </div>
+
+                <h3>Data Retention Limits</h3>
+                <p>
+                    Once the purge sequence is executed, your data is mathematically unrecoverable. We do not retain ghost profiles, soft-deleted rows, or offline caches on our backend.
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Hocus Focus. Built by Black0pal.</p>
+        </footer>
+    </div>
+</body>
 </html>
